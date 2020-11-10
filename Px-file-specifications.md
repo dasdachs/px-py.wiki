@@ -10,6 +10,10 @@
 
 You can find the full specs on the [Statistics Sweden’s website](https://www.scb.se/en/services/statistical-programs-for-px-files/px-file-format/)
 
+Table of content:
+- [General](#general)
+- [Mandatory keywords](#mandatory-keywords)
+
 ## General
 
 > PX-files consist of keywords that describes the contents or the data cube. Some keywords are mandatory while some are optional.
